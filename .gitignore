@@ -27,3 +27,7 @@ AGENTS.md
 .claude
 .pi
 .patch
+**/.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
