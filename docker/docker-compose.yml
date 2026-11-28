@@ -19,6 +19,9 @@ services:
   frappe:
     image: frappe/bench:latest
     command: bash /workspace/init.sh
+    dns:
+      - 8.8.8.8
+      - 1.1.1.1
     environment:
       - SHELL=/bin/bash
     working_dir: /home/frappe

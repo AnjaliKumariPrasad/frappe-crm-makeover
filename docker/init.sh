@@ -1,40 +1,48 @@
-#!bin/bash
 
-if [ -d "/home/frappe/frappe-bench/apps/frappe" ]; then
-    echo "Bench already exists, skipping init"
-    cd frappe-bench
-    bench start
-else
-    echo "Creating new bench..."
+#!/bin/bash
+set -e
+
+BENCH_DIR="/home/frappe/frappe-bench/bench"
+
+if [ -d "$BENCH_DIR/apps/frappe" ]; then
+    echo "Bench already exists, starting..."
+    cd "$BENCH_DIR"
+    exec bench start
 fi
 
-bench init --skip-redis-config-generation frappe-bench --version version-15
+echo "Creating new bench..."
 
-cd frappe-bench
+bench init --skip-redis-config-generation "$BENCH_DIR" --version version-15
 
-# Use containers instead of localhost
+cd "$BENCH_DIR"
+
+# Configure MariaDB and Redis
 bench set-mariadb-host mariadb
 bench set-redis-cache-host redis://redis:6379
 bench set-redis-queue-host redis://redis:6379
 bench set-redis-socketio-host redis://redis:6379
 
-# Remove redis, watch from Procfile
-sed -i '/redis/d' ./Procfile
-sed -i '/watch/d' ./Procfile
+# Remove Redis and watch processes from Procfile
+sed -i '/redis/d' Procfile
+sed -i '/watch/d' Procfile
 
+# Download CRM
 bench get-app crm --branch main
 
+# Create site
 bench new-site crm.localhost \
     --force \
-    --mariadb-root-password 123 \
-    --admin-password admin \
+    --mariadb-root-password "$MYSQL_ROOT_PASSWORD" \
+    --admin-password "$FRAPPE_ADMIN_PASSWORD" \
     --no-mariadb-socket
 
+# Install CRM
 bench --site crm.localhost install-app crm
+
 bench --site crm.localhost set-config developer_mode 1
 bench --site crm.localhost set-config mute_emails 1
 bench --site crm.localhost set-config server_script_enabled 1
 bench --site crm.localhost clear-cache
 bench use crm.localhost
 
-bench start
+exec bench start

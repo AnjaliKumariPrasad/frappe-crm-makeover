@@ -10,6 +10,7 @@ from datetime import datetime, timezone
 import docker
 from docker.errors import DockerException
 
+
 PROJECT = os.getenv("FRAPPE_COMPOSE_PROJECT", "")
 
 NAME_PREFIX = os.getenv("FRAPPE_CONTAINER_PREFIX", "frappe")
@@ -33,9 +34,14 @@ os.makedirs("reports", exist_ok=True)
 logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s %(levelname)s - %(message)s",
-    handlers=[logging.StreamHandler(), logging.FileHandler(LOG_FILE)],
+    handlers=[
+        logging.StreamHandler(),
+        logging.FileHandler(LOG_FILE)
+    ],
 )
+
 log = logging.getLogger("monitor")
+
 
 def find_frappe_containers(client):
     found = []
@@ -46,15 +52,14 @@ def find_frappe_containers(client):
             continue
 
         if PROJECT:
-
             if container.labels.get("com.docker.compose.project") == PROJECT:
                 found.append(container)
         else:
-
             if container.name.startswith(NAME_PREFIX):
                 found.append(container)
 
     return found
+
 
 def get_cpu_percent(stats):
     try:
@@ -72,10 +77,12 @@ def get_cpu_percent(stats):
 
         if system_total > 0 and cpu_used >= 0:
             return round(cpu_used / system_total * cores * 100, 2)
+
     except (KeyError, TypeError):
         pass
 
     return None
+
 
 def get_memory(stats):
     try:
@@ -88,11 +95,17 @@ def get_memory(stats):
         percent = used_mb / limit_mb * 100
 
         return round(used_mb, 1), round(limit_mb, 1), round(percent, 1)
+
     except (KeyError, TypeError, ZeroDivisionError):
         return None, None, None
 
+
 def analyze_logs(container):
-    result = {"log_available": True, "total_errors": 0, "sample_errors": []}
+    result = {
+        "log_available": True,
+        "total_errors": 0,
+        "sample_errors": []
+    }
 
     try:
         raw_logs = container.logs(tail=LOG_LINES, timestamps=True)
@@ -100,6 +113,7 @@ def analyze_logs(container):
 
         for line in text.splitlines():
             lowercase_line = line.lower()
+
             if any(word in lowercase_line for word in ERROR_WORDS):
                 result["total_errors"] += 1
 
@@ -111,6 +125,7 @@ def analyze_logs(container):
         result["log_available"] = False
 
     return result
+
 
 def check_container(container):
     container.reload()
@@ -141,10 +156,13 @@ def check_container(container):
         try:
             stats = container.stats(stream=False)
             info["cpu_percent"] = get_cpu_percent(stats)
+
             used, limit, percent = get_memory(stats)
+
             info["memory_usage_mb"] = used
             info["memory_limit_mb"] = limit
             info["memory_percent"] = percent
+
         except Exception:
             log.exception("Could not read stats of %s", container.name)
             info["issues"].append("could not read CPU/memory")
@@ -162,29 +180,36 @@ def check_container(container):
     elif status in ("exited", "dead", "created"):
 
         finished_normally = service in RUN_ONCE_SERVICES and exit_code == 0
+
         if not finished_normally:
             info["is_stopped"] = True
             info["issues"].append(f"stopped (exit code {exit_code})")
 
     else:
-
         info["issues"].append(f"unexpected state: {status}")
 
     info["log_analysis"] = analyze_logs(container)
+
     error_count = info["log_analysis"]["total_errors"]
+
     if error_count > 0:
         info["issues"].append(f"{error_count} error lines found in logs")
 
     return info
 
+
 def docker_is_local():
     docker_host = os.getenv("DOCKER_HOST", "")
     return docker_host == "" or docker_host.startswith(("unix://", "npipe://"))
 
+
 def restart_container(container, info):
 
     if container.name != TEST_CONTAINER_NAME:
-        log.warning("Recovery blocked for %s (not the disposable test container)", container.name)
+        log.warning(
+            "Recovery blocked for %s (not the disposable test container)",
+            container.name
+        )
         return None
 
     if not docker_is_local():
@@ -194,11 +219,15 @@ def restart_container(container, info):
     if not info["is_stopped"]:
         return None
 
-    action = {"container": container.name, "result": "failed"}
+    action = {
+        "container": container.name,
+        "result": "failed"
+    }
 
     try:
         log.warning("Restarting disposable test container")
         container.restart(timeout=10)
+
         time.sleep(3)
         container.reload()
 
@@ -213,8 +242,10 @@ def restart_container(container, info):
 
     return action
 
+
 def run_check(client):
     containers = find_frappe_containers(client)
+
     if not containers:
         log.warning("No Frappe containers found. Is FRAPPE_COMPOSE_PROJECT set correctly?")
 
@@ -225,16 +256,27 @@ def run_check(client):
 
         try:
             info = check_container(container)
+
         except Exception:
             log.exception("Check failed for %s", container.name)
-            info = {"name": container.name, "status": "unknown", "health": "unknown",
-                    "is_stopped": False, "is_unhealthy": False,
-                    "issues": ["check failed, see logs/monitor.log"]}
+
+            info = {
+                "name": container.name,
+                "status": "unknown",
+                "health": "unknown",
+                "is_stopped": False,
+                "is_unhealthy": False,
+                "issues": ["check failed, see logs/monitor.log"]
+            }
+
         all_results.append(info)
 
     stopped = [r["name"] for r in all_results if r["is_stopped"]]
     unhealthy = [r["name"] for r in all_results if r["is_unhealthy"]]
-    running_count = sum(1 for r in all_results if r["status"] == "running")
+
+    running_count = sum(
+        1 for r in all_results if r["status"] == "running"
+    )
 
     if not all_results:
         overall = "UNKNOWN"
@@ -254,32 +296,43 @@ def run_check(client):
         "stopped_containers": stopped,
         "unhealthy_containers": unhealthy,
         "containers": all_results,
-
-        "auto_recovery": {"scope": "disposable test container only"},
+        "auto_recovery": {
+            "scope": "disposable test container only"
+        },
     }
 
     try:
         with open(REPORT_FILE, "w") as file:
             json.dump(report, file, indent=2)
+
         log.info("JSON report saved: %s", REPORT_FILE)
+
     except OSError:
         log.exception("Could not save the report file")
 
     log.info("Monitoring finished: %s", overall)
+
     return report
+
 
 def test_recovery(client):
     test_container = None
+
     try:
         log.info("Creating disposable recovery test container")
+
         test_container = client.containers.run(
-            "alpine", ["sleep", "300"], name=TEST_CONTAINER_NAME, detach=True
+            "alpine",
+            ["sleep", "300"],
+            name=TEST_CONTAINER_NAME,
+            detach=True
         )
 
         log.info("Stopping disposable test container")
         test_container.stop(timeout=1)
 
         log.info("Testing automatic recovery")
+
         info = check_container(test_container)
         action = restart_container(test_container, info)
 
@@ -295,26 +348,40 @@ def test_recovery(client):
         return False
 
     finally:
-
         if test_container is not None:
             log.info("Removing disposable test container")
+
             try:
                 test_container.remove(force=True)
+
             except DockerException:
                 log.exception("Could not remove the test container")
 
+
 def main():
-    parser = argparse.ArgumentParser(description="Frappe CRM Docker monitor")
-    parser.add_argument("--watch", action="store_true",
-                        help="keep checking every 30 seconds")
-    parser.add_argument("--test-recovery", action="store_true",
-                        help="test auto-recovery with a disposable container")
+    parser = argparse.ArgumentParser(
+        description="Frappe CRM Docker monitor"
+    )
+
+    parser.add_argument(
+        "--watch",
+        action="store_true",
+        help="keep checking every 30 seconds"
+    )
+
+    parser.add_argument(
+        "--test-recovery",
+        action="store_true",
+        help="test auto-recovery with a disposable container"
+    )
+
     args = parser.parse_args()
 
     try:
         client = docker.from_env()
         client.ping()
         log.info("Docker connected successfully")
+
     except DockerException as error:
         log.error("Cannot connect to Docker. Is it running? (%s)", error)
         sys.exit(1)
@@ -323,19 +390,24 @@ def main():
         sys.exit(0 if test_recovery(client) else 1)
 
     log.info("Starting Frappe CRM monitoring")
+
     try:
         while True:
+
             try:
                 run_check(client)
+
             except DockerException:
                 log.exception("Docker error during the check")
 
             if not args.watch:
                 break
+
             time.sleep(WATCH_SECONDS)
 
     except KeyboardInterrupt:
         log.info("Stopped by user")
+
 
 if __name__ == "__main__":
     main()

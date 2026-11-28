@@ -1,0 +1,5 @@
+aws_region     = "ap-south-1"
+instance_id    = "i-0492816b5eba7aeb5"
+ec2_role_name  = "frappe-ec2-role"
+alert_email    = "anjali97067@gmail.com"
+container_name = "crm"

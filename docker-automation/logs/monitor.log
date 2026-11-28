@@ -1,0 +1,367 @@
+2026-11-06 00:53:03,602 INFO - Docker connected successfully
+2026-11-06 00:53:03,603 INFO - Starting Frappe CRM monitoring
+2026-11-06 00:53:03,730 INFO - Checking container: crm-redis-1
+2026-11-06 00:53:04,793 INFO - Checking container: crm-frappe-1
+2026-11-06 00:53:06,867 INFO - Checking container: crm-mariadb-1
+2026-11-06 00:53:08,794 INFO - JSON report saved: reports/health_report.json
+2026-11-06 00:53:08,794 INFO - Monitoring finished: WARNING
+2026-11-06 00:59:32,685 INFO - Docker connected successfully
+2026-11-06 00:59:32,685 INFO - Starting Frappe CRM monitoring
+2026-11-06 00:59:32,760 INFO - Checking container: crm-redis-1
+2026-11-06 00:59:33,807 INFO - Checking container: crm-frappe-1
+2026-11-06 00:59:35,827 INFO - Checking container: crm-mariadb-1
+2026-11-06 00:59:37,842 INFO - JSON report saved: reports/health_report.json
+2026-11-06 00:59:37,843 INFO - Monitoring finished: WARNING
+2026-11-06 01:00:07,923 INFO - Checking container: crm-redis-1
+2026-11-06 01:00:09,005 INFO - Checking container: crm-frappe-1
+2026-11-06 01:00:10,995 INFO - Checking container: crm-mariadb-1
+2026-11-06 01:00:12,988 INFO - JSON report saved: reports/health_report.json
+2026-11-06 01:00:12,989 INFO - Monitoring finished: WARNING
+2026-11-06 01:00:43,063 INFO - Checking container: crm-redis-1
+2026-11-06 01:00:44,154 INFO - Checking container: crm-frappe-1
+2026-11-06 01:00:46,107 INFO - Checking container: crm-mariadb-1
+2026-11-06 01:00:48,139 INFO - JSON report saved: reports/health_report.json
+2026-11-06 01:00:48,139 INFO - Monitoring finished: WARNING
+2026-11-06 01:01:18,276 INFO - Checking container: crm-redis-1
+2026-11-06 01:01:19,325 INFO - Checking container: crm-frappe-1
+2026-11-06 01:01:19,345 INFO - Checking container: crm-mariadb-1
+2026-11-06 01:01:21,354 INFO - JSON report saved: reports/health_report.json
+2026-11-06 01:01:21,355 INFO - Monitoring finished: CRITICAL
+2026-11-06 01:01:51,435 INFO - Checking container: crm-redis-1
+2026-11-06 01:01:53,078 INFO - Checking container: crm-frappe-1
+2026-11-06 01:01:53,103 INFO - Checking container: crm-mariadb-1
+2026-11-06 01:01:55,096 INFO - JSON report saved: reports/health_report.json
+2026-11-06 01:01:55,097 INFO - Monitoring finished: CRITICAL
+2026-11-06 01:02:25,227 INFO - Checking container: crm-redis-1
+2026-11-06 01:02:26,292 INFO - Checking container: crm-frappe-1
+2026-11-06 01:02:26,330 INFO - Checking container: crm-mariadb-1
+2026-11-06 01:02:28,285 INFO - JSON report saved: reports/health_report.json
+2026-11-06 01:02:28,285 INFO - Monitoring finished: CRITICAL
+2026-11-06 01:02:58,369 INFO - Checking container: crm-redis-1
+2026-11-06 01:02:59,413 INFO - Checking container: crm-frappe-1
+2026-11-06 01:02:59,437 INFO - Checking container: crm-mariadb-1
+2026-11-06 01:03:01,429 INFO - JSON report saved: reports/health_report.json
+2026-11-06 01:03:01,430 INFO - Monitoring finished: CRITICAL
+2026-11-06 01:03:31,521 INFO - Checking container: crm-redis-1
+2026-11-06 01:03:33,119 INFO - Checking container: crm-frappe-1
+2026-11-06 01:03:33,144 INFO - Checking container: crm-mariadb-1
+2026-11-06 01:03:35,124 INFO - JSON report saved: reports/health_report.json
+2026-11-06 01:03:35,124 INFO - Monitoring finished: CRITICAL
+2026-11-06 01:04:05,216 INFO - Checking container: crm-redis-1
+2026-11-06 01:04:06,269 INFO - Checking container: crm-frappe-1
+2026-11-06 01:04:06,290 INFO - Checking container: crm-mariadb-1
+2026-11-06 01:04:08,276 INFO - JSON report saved: reports/health_report.json
+2026-11-06 01:04:08,276 INFO - Monitoring finished: CRITICAL
+2026-11-06 01:04:38,372 INFO - Checking container: crm-redis-1
+2026-11-06 01:04:39,409 INFO - Checking container: crm-frappe-1
+2026-11-06 01:04:39,433 INFO - Checking container: crm-mariadb-1
+2026-11-06 01:04:41,425 INFO - JSON report saved: reports/health_report.json
+2026-11-06 01:04:41,425 INFO - Monitoring finished: CRITICAL
+2026-11-06 01:05:11,529 INFO - Checking container: crm-redis-1
+2026-11-06 01:05:13,183 INFO - Checking container: crm-frappe-1
+2026-11-06 01:05:13,214 INFO - Checking container: crm-mariadb-1
+2026-11-06 01:05:15,199 INFO - JSON report saved: reports/health_report.json
+2026-11-06 01:05:15,199 INFO - Monitoring finished: CRITICAL
+2026-11-06 01:05:45,287 INFO - Checking container: crm-redis-1
+2026-11-06 01:05:46,332 INFO - Checking container: crm-frappe-1
+2026-11-06 01:05:46,357 INFO - Checking container: crm-mariadb-1
+2026-11-06 01:05:48,345 INFO - JSON report saved: reports/health_report.json
+2026-11-06 01:05:48,346 INFO - Monitoring finished: CRITICAL
+2026-11-06 01:06:18,418 INFO - Checking container: crm-redis-1
+2026-11-06 01:06:19,459 INFO - Checking container: crm-frappe-1
+2026-11-06 01:06:19,492 INFO - Checking container: crm-mariadb-1
+2026-11-06 01:06:21,480 INFO - JSON report saved: reports/health_report.json
+2026-11-06 01:06:21,480 INFO - Monitoring finished: CRITICAL
+2026-11-06 01:06:51,569 INFO - Checking container: crm-redis-1
+2026-11-06 01:06:53,219 INFO - Checking container: crm-frappe-1
+2026-11-06 01:06:53,245 INFO - Checking container: crm-mariadb-1
+2026-11-06 01:06:55,220 INFO - JSON report saved: reports/health_report.json
+2026-11-06 01:06:55,220 INFO - Monitoring finished: CRITICAL
+2026-11-06 01:09:09,358 INFO - Docker connected successfully
+2026-11-06 01:09:09,360 INFO - Starting Frappe CRM monitoring
+2026-11-06 01:09:09,448 WARNING - No Frappe containers found. Is FRAPPE_COMPOSE_PROJECT set correctly?
+2026-11-06 01:09:09,449 INFO - JSON report saved: reports/health_report.json
+2026-11-06 01:09:09,449 INFO - Monitoring finished: UNKNOWN
+2026-11-06 01:09:39,536 WARNING - No Frappe containers found. Is FRAPPE_COMPOSE_PROJECT set correctly?
+2026-11-06 01:09:39,537 INFO - JSON report saved: reports/health_report.json
+2026-11-06 01:09:39,537 INFO - Monitoring finished: UNKNOWN
+2026-11-06 01:10:09,632 WARNING - No Frappe containers found. Is FRAPPE_COMPOSE_PROJECT set correctly?
+2026-11-06 01:10:09,633 INFO - JSON report saved: reports/health_report.json
+2026-11-06 01:10:09,633 INFO - Monitoring finished: UNKNOWN
+2026-11-06 01:10:39,768 WARNING - No Frappe containers found. Is FRAPPE_COMPOSE_PROJECT set correctly?
+2026-11-06 01:10:39,770 INFO - JSON report saved: reports/health_report.json
+2026-11-06 01:10:39,771 INFO - Monitoring finished: UNKNOWN
+2026-11-06 01:11:01,567 INFO - Stopped by user
+2026-11-06 01:11:04,470 INFO - Docker connected successfully
+2026-11-06 01:11:04,470 INFO - Creating disposable recovery test container
+2026-11-06 01:11:24,125 INFO - Stopping disposable test container
+2026-11-06 01:11:25,357 INFO - Testing automatic recovery
+2026-11-06 01:11:25,385 WARNING - Restarting disposable test container
+2026-11-06 01:11:28,610 INFO - Recovery successful
+2026-11-06 01:11:28,611 INFO - AUTO-RECOVERY TEST PASSED
+2026-11-06 01:11:28,611 INFO - Removing disposable test container
+2026-11-06 01:21:43,437 INFO - Docker connected successfully
+2026-11-06 01:21:43,438 INFO - Creating disposable recovery test container
+2026-11-06 01:21:43,479 ERROR - Recovery test could not run
+Traceback (most recent call last):
+  File "C:\Users\ANJALI PRASAD\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\docker\api\client.py", line 275, in _raise_for_status
+    response.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\ANJALI PRASAD\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 409 Client Error: Conflict for url: http+docker://localnpipe/v1.55/containers/create?name=frappe-monitor-recovery-test
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\DevOps Codes\INTERSHIP PROJECT\PearlThoughts\Task_1\frappe-crm-devops-internship\docker-automation\monitor.py", line 275, in test_recovery
+    test_container = client.containers.run(
+        "alpine", ["sleep", "300"], name=TEST_CONTAINER_NAME, detach=True
+    )
+  File "C:\Users\ANJALI PRASAD\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\docker\models\containers.py", line 877, in run
+    container = self.create(image=image, command=command,
+                            detach=detach, **kwargs)
+  File "C:\Users\ANJALI PRASAD\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\docker\models\containers.py", line 936, in create
+    resp = self.client.api.create_container(**create_kwargs)
+  File "C:\Users\ANJALI PRASAD\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\docker\api\container.py", line 440, in create_container
+    return self.create_container_from_config(config, name, platform)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANJALI PRASAD\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\docker\api\container.py", line 457, in create_container_from_config
+    return self._result(res, True)
+           ~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\ANJALI PRASAD\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\docker\api\client.py", line 281, in _result
+    self._raise_for_status(response)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\ANJALI PRASAD\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\docker\api\client.py", line 277, in _raise_for_status
+    raise create_api_error_from_http_exception(e) from e
+          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\ANJALI PRASAD\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\docker\errors.py", line 39, in create_api_error_from_http_exception
+    raise cls(e, response=response, explanation=explanation) from e
+docker.errors.APIError: 409 Client Error for http+docker://localnpipe/v1.55/containers/create?name=frappe-monitor-recovery-test: Conflict ("Conflict. The container name "/frappe-monitor-recovery-test" is already in use by container "113f7b056eb8225cc8ed2c9f4eb87f8f3442b2f1175a86ed40aed7b98731710b". You have to remove (or rename) that container to be able to reuse that name.")
+2026-11-06 01:23:18,081 INFO - Docker connected successfully
+2026-11-06 01:23:18,081 INFO - Creating disposable recovery test container
+2026-11-06 01:23:18,104 ERROR - Recovery test could not run
+Traceback (most recent call last):
+  File "C:\Users\ANJALI PRASAD\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\docker\api\client.py", line 275, in _raise_for_status
+    response.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\ANJALI PRASAD\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 409 Client Error: Conflict for url: http+docker://localnpipe/v1.55/containers/create?name=frappe-monitor-recovery-test
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\DevOps Codes\INTERSHIP PROJECT\PearlThoughts\Task_1\frappe-crm-devops-internship\docker-automation\monitor.py", line 275, in test_recovery
+    test_container = client.containers.run(
+        "alpine", ["sleep", "300"], name=TEST_CONTAINER_NAME, detach=True
+    )
+  File "C:\Users\ANJALI PRASAD\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\docker\models\containers.py", line 877, in run
+    container = self.create(image=image, command=command,
+                            detach=detach, **kwargs)
+  File "C:\Users\ANJALI PRASAD\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\docker\models\containers.py", line 936, in create
+    resp = self.client.api.create_container(**create_kwargs)
+  File "C:\Users\ANJALI PRASAD\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\docker\api\container.py", line 440, in create_container
+    return self.create_container_from_config(config, name, platform)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ANJALI PRASAD\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\docker\api\container.py", line 457, in create_container_from_config
+    return self._result(res, True)
+           ~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\ANJALI PRASAD\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\docker\api\client.py", line 281, in _result
+    self._raise_for_status(response)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\ANJALI PRASAD\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\docker\api\client.py", line 277, in _raise_for_status
+    raise create_api_error_from_http_exception(e) from e
+          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\ANJALI PRASAD\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\docker\errors.py", line 39, in create_api_error_from_http_exception
+    raise cls(e, response=response, explanation=explanation) from e
+docker.errors.APIError: 409 Client Error for http+docker://localnpipe/v1.55/containers/create?name=frappe-monitor-recovery-test: Conflict ("Conflict. The container name "/frappe-monitor-recovery-test" is already in use by container "113f7b056eb8225cc8ed2c9f4eb87f8f3442b2f1175a86ed40aed7b98731710b". You have to remove (or rename) that container to be able to reuse that name.")
+2026-11-06 01:24:14,266 INFO - Docker connected successfully
+2026-11-06 01:24:14,266 INFO - Creating disposable recovery test container
+2026-11-06 01:24:14,699 INFO - Stopping disposable test container
+2026-11-06 01:24:15,899 INFO - Testing automatic recovery
+2026-11-06 01:24:15,913 WARNING - Restarting disposable test container
+2026-11-06 01:24:19,057 INFO - Recovery successful
+2026-11-06 01:24:19,057 INFO - AUTO-RECOVERY TEST PASSED
+2026-11-06 01:24:19,057 INFO - Removing disposable test container
+2026-11-06 01:29:06,767 INFO - Docker connected successfully
+2026-11-06 01:29:06,768 INFO - Starting Frappe CRM monitoring
+2026-11-06 01:29:06,806 WARNING - No Frappe containers found. Is FRAPPE_COMPOSE_PROJECT set correctly?
+2026-11-06 01:29:06,807 INFO - JSON report saved: reports/health_report.json
+2026-11-06 01:29:06,807 INFO - Monitoring finished: UNKNOWN
+2026-11-06 01:29:26,711 INFO - Docker connected successfully
+2026-11-06 01:29:26,711 INFO - Starting Frappe CRM monitoring
+2026-11-06 01:29:26,760 WARNING - No Frappe containers found. Is FRAPPE_COMPOSE_PROJECT set correctly?
+2026-11-06 01:29:26,761 INFO - JSON report saved: reports/health_report.json
+2026-11-06 01:29:26,761 INFO - Monitoring finished: UNKNOWN
+2026-11-06 01:32:40,618 INFO - Docker connected successfully
+2026-11-06 01:32:40,618 INFO - Starting Frappe CRM monitoring
+2026-11-06 01:32:40,659 INFO - Checking container: crm-redis-1
+2026-11-06 01:32:42,379 INFO - Checking container: crm-frappe-1
+2026-11-06 01:32:44,310 INFO - Checking container: crm-mariadb-1
+2026-11-06 01:32:46,321 INFO - JSON report saved: reports/health_report.json
+2026-11-06 01:32:46,321 INFO - Monitoring finished: WARNING
+2026-11-06 01:55:59,157 INFO - Docker connected successfully
+2026-11-06 01:55:59,157 INFO - Starting Frappe CRM monitoring
+2026-11-06 01:55:59,201 INFO - Checking container: crm-redis-1
+2026-11-06 01:56:00,272 INFO - Checking container: crm-frappe-1
+2026-11-06 01:56:02,229 INFO - Checking container: crm-mariadb-1
+2026-11-06 01:56:04,244 INFO - JSON report saved: reports/health_report.json
+2026-11-06 01:56:04,244 INFO - Monitoring finished: WARNING
+2026-11-06 01:57:21,757 INFO - Docker connected successfully
+2026-11-06 01:57:21,757 INFO - Starting Frappe CRM monitoring
+2026-11-06 01:57:21,801 INFO - Checking container: crm-redis-1
+2026-11-06 01:57:23,362 INFO - Checking container: crm-frappe-1
+2026-11-06 01:57:23,379 INFO - Checking container: crm-mariadb-1
+2026-11-06 01:57:25,366 INFO - JSON report saved: reports/health_report.json
+2026-11-06 01:57:25,366 INFO - Monitoring finished: CRITICAL
+2026-11-06 02:04:21,132 INFO - Docker connected successfully
+2026-11-06 02:04:21,132 INFO - Starting Frappe CRM monitoring
+2026-11-06 02:04:21,215 INFO - Checking container: crm-redis-1
+2026-11-06 02:04:22,248 INFO - Checking container: crm-frappe-1
+2026-11-06 02:04:24,264 INFO - Checking container: crm-mariadb-1
+2026-11-06 02:04:26,266 INFO - JSON report saved: reports/health_report.json
+2026-11-06 02:04:26,267 INFO - Monitoring finished: WARNING
+2026-11-06 02:04:29,961 INFO - Stopped by user
+2026-11-06 02:04:33,548 INFO - Docker connected successfully
+2026-11-06 02:04:33,551 INFO - Creating disposable recovery test container
+2026-11-06 02:04:33,972 INFO - Stopping disposable test container
+2026-11-06 02:04:35,146 INFO - Testing automatic recovery
+2026-11-06 02:04:35,158 WARNING - Restarting disposable test container
+2026-11-06 02:04:38,294 INFO - Recovery successful
+2026-11-06 02:04:38,295 INFO - AUTO-RECOVERY TEST PASSED
+2026-11-06 02:04:38,295 INFO - Removing disposable test container
+2026-11-06 02:17:51,630 INFO - Docker connected successfully
+2026-11-06 02:17:51,631 INFO - Starting Frappe CRM monitoring
+2026-11-06 02:17:51,735 INFO - Checking container: crm-redis-1
+2026-11-06 02:17:52,779 INFO - Checking container: crm-frappe-1
+2026-11-06 02:17:54,799 INFO - Checking container: crm-mariadb-1
+2026-11-06 02:17:56,807 INFO - JSON report saved: reports/health_report.json
+2026-11-06 02:17:56,808 INFO - Monitoring finished: WARNING
+2026-11-06 02:20:19,145 INFO - Docker connected successfully
+2026-11-06 02:20:19,146 INFO - Starting Frappe CRM monitoring
+2026-11-06 02:20:19,267 INFO - Checking container: crm-redis-1
+2026-11-06 02:20:20,373 INFO - Checking container: crm-frappe-1
+2026-11-06 02:20:22,396 INFO - Checking container: crm-mariadb-1
+2026-11-06 02:20:24,397 INFO - JSON report saved: reports/health_report.json
+2026-11-06 02:20:24,397 INFO - Monitoring finished: WARNING
+2026-11-06 02:21:05,296 INFO - Docker connected successfully
+2026-11-06 02:21:05,296 INFO - Starting Frappe CRM monitoring
+2026-11-06 02:21:05,370 INFO - Checking container: crm-redis-1
+2026-11-06 02:21:06,438 INFO - Checking container: crm-frappe-1
+2026-11-06 02:21:06,584 INFO - Checking container: crm-mariadb-1
+2026-11-06 02:21:08,427 INFO - JSON report saved: reports/health_report.json
+2026-11-06 02:21:08,428 INFO - Monitoring finished: CRITICAL
+2026-11-06 02:22:12,408 INFO - Docker connected successfully
+2026-11-06 02:22:12,409 INFO - Starting Frappe CRM monitoring
+2026-11-06 02:22:12,484 INFO - Checking container: crm-redis-1
+2026-11-06 02:22:14,400 INFO - Checking container: crm-frappe-1
+2026-11-06 02:22:14,499 INFO - Checking container: crm-mariadb-1
+2026-11-06 02:22:16,377 INFO - JSON report saved: reports/health_report.json
+2026-11-06 02:22:16,378 INFO - Monitoring finished: CRITICAL
+2026-11-06 02:22:46,441 INFO - Checking container: crm-redis-1
+2026-11-06 02:22:47,474 INFO - Checking container: crm-frappe-1
+2026-11-06 02:22:49,477 INFO - Checking container: crm-mariadb-1
+2026-11-06 02:22:51,487 INFO - JSON report saved: reports/health_report.json
+2026-11-06 02:22:51,487 INFO - Monitoring finished: WARNING
+2026-11-06 02:23:01,645 INFO - Stopped by user
+2026-11-06 02:23:11,523 INFO - Docker connected successfully
+2026-11-06 02:23:11,523 INFO - Creating disposable recovery test container
+2026-11-06 02:23:12,283 INFO - Stopping disposable test container
+2026-11-06 02:23:13,550 INFO - Testing automatic recovery
+2026-11-06 02:23:13,579 WARNING - Restarting disposable test container
+2026-11-06 02:23:16,794 INFO - Recovery successful
+2026-11-06 02:23:16,794 INFO - AUTO-RECOVERY TEST PASSED
+2026-11-06 02:23:16,794 INFO - Removing disposable test container
+2026-11-06 02:25:20,572 INFO - Docker connected successfully
+2026-11-06 02:25:20,572 INFO - Starting Frappe CRM monitoring
+2026-11-06 02:25:20,638 INFO - Checking container: crm-redis-1
+2026-11-06 02:25:21,703 INFO - Checking container: crm-frappe-1
+2026-11-06 02:25:23,722 INFO - Checking container: crm-mariadb-1
+2026-11-06 02:25:25,711 INFO - JSON report saved: reports/health_report.json
+2026-11-06 02:25:25,712 INFO - Monitoring finished: WARNING
+2026-11-06 02:27:44,806 INFO - Docker connected successfully
+2026-11-06 02:27:44,807 INFO - Starting Frappe CRM monitoring
+2026-11-06 02:27:44,879 INFO - Checking container: crm-redis-1
+2026-11-06 02:27:46,643 INFO - Checking container: crm-frappe-1
+2026-11-06 02:27:48,623 INFO - Checking container: crm-mariadb-1
+2026-11-06 02:27:50,637 INFO - JSON report saved: reports/health_report.json
+2026-11-06 02:27:50,637 INFO - Monitoring finished: WARNING
+2026-11-06 02:28:35,292 INFO - Docker connected successfully
+2026-11-06 02:28:35,293 INFO - Starting Frappe CRM monitoring
+2026-11-06 02:28:35,366 INFO - Checking container: crm-redis-1
+2026-11-06 02:28:36,688 INFO - Checking container: crm-frappe-1
+2026-11-06 02:28:36,716 INFO - Checking container: crm-mariadb-1
+2026-11-06 02:28:38,658 INFO - JSON report saved: reports/health_report.json
+2026-11-06 02:28:38,658 INFO - Monitoring finished: CRITICAL
+2026-11-06 02:29:22,600 INFO - Docker connected successfully
+2026-11-06 02:29:22,600 INFO - Starting Frappe CRM monitoring
+2026-11-06 02:29:22,707 INFO - Checking container: crm-redis-1
+2026-11-06 02:29:24,678 INFO - Checking container: crm-frappe-1
+2026-11-06 02:29:24,719 INFO - Checking container: crm-mariadb-1
+2026-11-06 02:29:26,662 INFO - JSON report saved: reports/health_report.json
+2026-11-06 02:29:26,662 INFO - Monitoring finished: CRITICAL
+2026-11-06 02:29:56,733 INFO - Checking container: crm-redis-1
+2026-11-06 02:29:57,761 INFO - Checking container: crm-frappe-1
+2026-11-06 02:29:59,768 INFO - Checking container: crm-mariadb-1
+2026-11-06 02:30:01,782 INFO - JSON report saved: reports/health_report.json
+2026-11-06 02:30:01,783 INFO - Monitoring finished: WARNING
+2026-11-06 02:30:10,590 INFO - Stopped by user
+2026-11-06 02:30:15,693 INFO - Docker connected successfully
+2026-11-06 02:30:15,694 INFO - Creating disposable recovery test container
+2026-11-06 02:30:16,315 INFO - Stopping disposable test container
+2026-11-06 02:30:17,559 INFO - Testing automatic recovery
+2026-11-06 02:30:17,620 WARNING - Restarting disposable test container
+2026-11-06 02:30:20,820 INFO - Recovery successful
+2026-11-06 02:30:20,820 INFO - AUTO-RECOVERY TEST PASSED
+2026-11-06 02:30:20,820 INFO - Removing disposable test container
+2026-11-06 08:18:18,467 INFO - Docker connected successfully
+2026-11-06 08:18:18,468 INFO - Creating disposable recovery test container
+2026-11-06 08:18:18,876 INFO - Stopping disposable test container
+2026-11-06 08:18:20,137 INFO - Testing automatic recovery
+2026-11-06 08:18:20,159 WARNING - Restarting disposable test container
+2026-11-06 08:18:23,323 INFO - Recovery successful
+2026-11-06 08:18:23,323 INFO - AUTO-RECOVERY TEST PASSED
+2026-11-06 08:18:23,324 INFO - Removing disposable test container
+2026-11-06 08:19:33,308 INFO - Docker connected successfully
+2026-11-06 08:19:33,308 INFO - Starting Frappe CRM monitoring
+2026-11-06 08:19:33,410 WARNING - No Frappe containers found. Is FRAPPE_COMPOSE_PROJECT set correctly?
+2026-11-06 08:19:33,412 INFO - JSON report saved: reports/health_report.json
+2026-11-06 08:19:33,413 INFO - Monitoring finished: UNKNOWN
+2026-11-06 08:19:56,565 INFO - Docker connected successfully
+2026-11-06 08:19:56,566 INFO - Starting Frappe CRM monitoring
+2026-11-06 08:19:56,635 INFO - Checking container: crm-redis-1
+2026-11-06 08:19:57,681 INFO - Checking container: crm-frappe-1
+2026-11-06 08:19:59,691 INFO - Checking container: crm-mariadb-1
+2026-11-06 08:20:01,720 INFO - JSON report saved: reports/health_report.json
+2026-11-06 08:20:01,720 INFO - Monitoring finished: WARNING
+2026-11-06 09:51:33,089 INFO - Docker connected successfully
+2026-11-06 09:51:33,090 INFO - Starting Frappe CRM monitoring
+2026-11-06 09:51:33,134 INFO - Checking container: crm-redis-1
+2026-11-06 09:51:34,169 INFO - Checking container: crm-frappe-1
+2026-11-06 09:51:36,170 INFO - Checking container: crm-mariadb-1
+2026-11-06 09:51:38,181 INFO - JSON report saved: reports/health_report.json
+2026-11-06 09:51:38,182 INFO - Monitoring finished: WARNING
+2026-11-06 09:51:45,891 INFO - Docker connected successfully
+2026-11-06 09:51:45,891 INFO - Starting Frappe CRM monitoring
+2026-11-06 09:51:45,932 INFO - Checking container: crm-redis-1
+2026-11-06 09:51:47,531 INFO - Checking container: crm-frappe-1
+2026-11-06 09:51:49,497 INFO - Checking container: crm-mariadb-1
+2026-11-06 09:51:51,504 INFO - JSON report saved: reports/health_report.json
+2026-11-06 09:51:51,504 INFO - Monitoring finished: WARNING
+2026-11-06 09:51:55,506 INFO - Stopped by user
+2026-11-06 09:52:00,041 INFO - Docker connected successfully
+2026-11-06 09:52:00,041 INFO - Creating disposable recovery test container
+2026-11-06 09:52:00,881 INFO - Stopping disposable test container
+2026-11-06 09:52:02,055 INFO - Testing automatic recovery
+2026-11-06 09:52:02,072 WARNING - Restarting disposable test container
+2026-11-06 09:52:05,205 INFO - Recovery successful
+2026-11-06 09:52:05,205 INFO - AUTO-RECOVERY TEST PASSED
+2026-11-06 09:52:05,205 INFO - Removing disposable test container
+2026-11-06 10:16:42,739 INFO - Docker connected successfully
+2026-11-06 10:16:42,740 INFO - Starting Frappe CRM monitoring
+2026-11-06 10:16:42,953 INFO - Checking container: crm-redis-1
+2026-11-06 10:16:44,021 INFO - Checking container: crm-frappe-1
+2026-11-06 10:16:46,038 INFO - Checking container: crm-mariadb-1
+2026-11-06 10:16:48,044 INFO - JSON report saved: reports/health_report.json
+2026-11-06 10:16:48,044 INFO - Monitoring finished: WARNING

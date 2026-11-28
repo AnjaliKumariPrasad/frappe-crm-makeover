@@ -1,6 +1,6 @@
 {
   "project": "crm",
-  "generated_at": "2026-11-05T20:02:46.320475+00:00",
+  "generated_at": "2026-11-06T04:46:48.043692+00:00",
   "overall_status": "WARNING",
   "total_containers": 3,
   "running_containers": 3,
@@ -12,8 +12,8 @@
       "status": "running",
       "health": "not_configured",
       "exit_code": 0,
-      "cpu_percent": 0.3,
-      "memory_usage_mb": 9.5,
+      "cpu_percent": 0.29,
+      "memory_usage_mb": 11.7,
       "memory_limit_mb": 5928.6,
       "memory_percent": 0.2,
       "is_stopped": false,
@@ -25,8 +25,8 @@
         "log_available": true,
         "total_errors": 2,
         "sample_errors": [
-          "2026-11-05T16:05:44.050727907Z 1:M 05 Nov 2026 16:05:44.050 * <bf> \t{ bf-error-rate       :      0.01 }",
-          "2026-11-05T19:59:16.041846262Z 1:M 05 Nov 2026 19:59:16.041 * <bf> \t{ bf-error-rate       :      0.01 }"
+          "2026-11-05T19:59:16.041846262Z 1:M 05 Nov 2026 19:59:16.041 * <bf> \t{ bf-error-rate       :      0.01 }",
+          "2026-11-06T02:45:48.945507471Z 1:M 06 Nov 2026 02:45:48.945 * <bf> \t{ bf-error-rate       :      0.01 }"
         ]
       }
     },
@@ -35,20 +35,19 @@
       "status": "running",
       "health": "not_configured",
       "exit_code": 0,
-      "cpu_percent": 4.07,
-      "memory_usage_mb": 477.0,
+      "cpu_percent": 4.56,
+      "memory_usage_mb": 449.8,
       "memory_limit_mb": 5928.6,
-      "memory_percent": 8.0,
+      "memory_percent": 7.6,
       "is_stopped": false,
       "is_unhealthy": false,
       "issues": [
-        "6 error lines found in logs"
+        "5 error lines found in logs"
       ],
       "log_analysis": {
         "log_available": true,
-        "total_errors": 6,
+        "total_errors": 5,
         "sample_errors": [
-          "2026-11-05T02:13:14.522290023Z 02:13:14 web.1      | 172.18.0.1 - - [05/Nov/2026 02:13:14] \"GET /assets/crm/frontend/assets/ErrorMessage-kfLqy4du.js HTTP/1.1\" 200 -",
           "2026-11-05T19:39:36.236869425Z 19:39:36 socketio.1 |     throw er; // Unhandled 'error' event",
           "2026-11-05T19:39:36.237526077Z 19:39:36 socketio.1 | SocketClosedUnexpectedlyError: Socket closed unexpectedly",
           "2026-11-05T19:39:36.239546355Z 19:39:36 socketio.1 | Emitted 'error' event on RedisClient instance at:",
@@ -62,10 +61,10 @@
       "status": "running",
       "health": "not_configured",
       "exit_code": 0,
-      "cpu_percent": 0.02,
-      "memory_usage_mb": 90.6,
+      "cpu_percent": 0.06,
+      "memory_usage_mb": 121.5,
       "memory_limit_mb": 5928.6,
-      "memory_percent": 1.5,
+      "memory_percent": 2.1,
       "is_stopped": false,
       "is_unhealthy": false,
       "issues": [],
